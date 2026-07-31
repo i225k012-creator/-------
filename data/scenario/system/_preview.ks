@@ -1,0 +1,7 @@
+[hidemenubutton] 
+[eval exp="f._system_preview_ks='scene1.ks'"] 
+[preload  storage="./data/bgimage/Hakkei.png"  ]
+[preload  storage="./data/bgimage/ude_nomal.png"  ]
+[preload  storage="./data/fgimage/default/tataku_te.png"  ]
+[preload  storage="./data/bgimage/sipping_ude.png"  ]
+[return] 

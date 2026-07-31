@@ -1,0 +1,5 @@
+[preload  storage="./data/bgimage/Hakkei.png"  ]
+[preload  storage="./data/bgimage/ude_nomal.png"  ]
+[preload  storage="./data/fgimage/default/tataku_te.png"  ]
+[preload  storage="./data/bgimage/sipping_ude.png"  ]
+[return]
